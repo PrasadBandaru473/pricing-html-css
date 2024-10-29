@@ -1,35 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
 
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./images/favicon-32x32.png"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- displays site properly based on user's device -->
 
-    <title>Pricing component</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <link rel="stylesheet" href="style.css">
+  <title>Pricing component</title>
+</head>
 
-    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-    <style>
-      .attribution {
-        font-size: 11px;
-        text-align: center;
-      }
-      .attribution a {
-        color: hsl(228, 45%, 44%);
-      }
-    </style>
-  </head>
-  <body>
-    Our Pricing Annually Monthly Basic &dollar;19.99 &dollar;199.99 500 GB
-    Storage 2 Users Allowed Send up to 3 GB Learn More Professional
-    &dollar;24.99 &dollar;249.99 1 TB Storage 5 Users Allowed Send up to 10 GB
-    Learn More Master &dollar;39.99 &dollar;399.99 2 TB Storage 10 Users Allowed
-    Send up to 20 GB Learn More
-  </body>
+<body>
+  <!-- Design top-stripes -->
+  <img class="design-stripe-top" src="/images/bg-top.svg" alt="">
+
+  <!-- Heading -->
+  <h1 class="Heading">Our Pricing</h1>
+
+  <!-- Select Plan menu -->
+  <div class="select-plan">
+    <p class="annually plan-name">Annually</p>
+    <button class="select-plan-button">
+      <div class="toggle-circle"></div>
+    </button>
+    <p class="monthly plan-name">Monthly</p>
+  </div>
+
+  <!-- plan details -->
+
+  <div class="all-plan-details">
+
+    <!-- Basic plan card -->
+    <div class="basic-plan plan-card">
+      <h5 class="basic-heading plan-heading">Basic</h5>
+      <div class="plan-price-container">
+        <div class="dollar">$</div>
+        <h1 class="basic-plan plan-price">199.99</h1>
+      </div>
+      <div class="current-plan-benefits">
+        <p class="storage padding">500 GB Storage</p>
+        <p class="users-allowed padding"> 2 Users Allowed</p>
+        <p class="data-limit padding"> Send up to 3 GB</p>
+      </div>
+      <buttom class="learn-more">LEARN MORE</buttom>
+    </div>
+
+    <!-- Professinal plan card -->
+
+    <div class="professional-plan plan-card active">
+      <h5 class="professional-heading plan-heading plan-heading-active">Professional</h5>
+      <div class="plan-price-container">
+        <div class="dollar dollar-active">$</div>
+        <h1 class="professinal-plan plan-price plan-price-active">249.99</h1>
+      </div>
+      <div class="current-plan-benefits">
+        <p class="storage padding storage-border-active">1 TB Storage</p>
+        <p class="users-allowed padding users-allowed-border-active">5 Users Allowed</p>
+        <p class="data-limit padding data-limit-border-active">Send up to 10GB</p>
+      </div>
+      <buttom class="learn-more learn-more-active">LEARN MORE</buttom>
+    </div>
+
+    <!-- master plan card -->
+
+    <div class="master-plan plan-card">
+      <h5 class="master-heading plan-heading">Master</h5>
+      <div class="plan-price-container">
+        <div class="dollar">$</div>
+        <h1 class="master-plan plan-price">399.99</h1>
+      </div>
+      <div class="current-plan-benefits">
+        <p class="storage padding"> 2 TB Storage</p>
+        <p class="users-allowed padding">10 Users Allowed</p>
+        <p class="data-limit padding">Send up to 20 GB</p>
+      </div>
+      <buttom class="learn-more">LEARN MORE</buttom>
+    </div>
+  </div>
+
+  <!-- Bottom design stripe -->
+  <img class="design-stripe-bottom" src="/images/bg-bottom.svg" alt="">
+
+  <script src="script.js"></script>
+</body>
+
 </html>

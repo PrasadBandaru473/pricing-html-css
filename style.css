@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(240, 78%, 98%);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 3rem;
+    font-family: Montserrat;
+}
+
+.design-stripe-top {
+    z-index: -1;
+    position: absolute;
+    top: 0;
+    right: 0;
+    overflow: hidden;
+}
+
+.design-stripe-bottom {
+    z-index: -1;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.Heading {
+    color:hsl(233, 13%, 49%);
+    font-size: clamp(2rem,3vw,8rem);
+}
+
+.select-plan {
+    display: flex;
+    align-items: center;
+    margin: 3rem;
+    font-size: clamp(1rem,1vw,4rem);
+}
+
+.select-plan-button {
+    border: none;
+    background-image: linear-gradient(hsl(236, 72%, 79%),hsl(237, 63%, 64%));
+    border-radius: 20px;
+    min-width: 3rem;
+    padding: 0.2rem;
+    margin: 0 2rem;
+    position: relative;
+    &:hover {
+        opacity: 0.7;
+    }
+}
+
+.select-plan-button-monthly {
+    display: flex;
+    justify-content: end;
+}
+
+.toggle-circle {
+    width: 20px;
+    height: 20px;
+    background-color: hsl(240, 78%, 98%);
+    border-radius: 50%;
+}
+
+.plan-name {
+    color:hsl(233, 13%, 49%);
+    font-weight: 700;
+}
+
+.all-plan-details {
+    display: flex;
+    padding: 1rem;
+}
+
+.plan-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    color: hsl(233, 13%, 49%);
+    font-weight: 700;
+}
+
+.plan-heading {
+    color: hsl(233, 13%, 49%);
+    padding: 0.5rem 0;
+    font-size: clamp(1rem,1vw,4rem);
+}
+
+.plan-price-container  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plan-price {
+    color: hsl(232, 13%, 33%);
+    font-size: clamp(3rem,1vw,8rem);
+}
+
+.dollar {
+    font-size: clamp(1.7rem,1vw,4rem);
+    color: hsl(232, 13%, 33%);
+}
+
+.current-plan-benefits {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 2rem 0;
+    width: 100%;
+    font-size: clamp(1rem,1vw,4rem);
+}
+
+.padding {
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+    margin: 0 3.5rem;
+}
+
+.storage {
+    border-top: 0.2px solid hsl(225, 20%, 96%);
+}
+
+.users-allowed {
+    border-top: 0.2px solid hsl(220, 6%, 93%);
+}
+
+.data-limit {
+    border-top: 0.2px solid hsl(225, 20%, 90%);
+    border-bottom: 0.2px solid hsl(225, 20%, 87%);
+}
+
+.storage-border-active {
+    border-top: 0.2px solid hsl(237, 63%,74%);
+}
+
+.users-allowed-border-active{
+    border-top: 0.2px solid hsl(237, 63%,74%);
+}
+
+.data-limit-border-active {
+    border-top: 0.2px solid hsl(237, 63%,74%);
+    border-bottom: 0.2px solid hsl(237, 63%,76%);
+}
+
+
+
+.learn-more {
+    background-image: linear-gradient(hsl(236, 72%, 79%),hsl(237, 63%, 64%));
+    padding: 0.6rem;
+    color: hsl(240, 78%, 98%);
+    font-weight: 700;
+    font-size: clamp(0.7rem,0.5vw,3rem);
+    width: 100%;
+    text-align: center;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid transparent;
+    &:hover {
+        background-image: none;
+        color: hsl(237, 63%, 64%);
+        border: 1px solid hsl(233, 13%, 49%);
+    }
+}
+
+.active {
+    background-image: linear-gradient(hsl(236, 72%, 79%),hsl(237, 63%, 64%));
+    color: hsl(240, 78%, 98%);
+    transform: scale(1.07);
+}
+
+.plan-heading-active {
+    color:hsl(240, 78%, 98%);
+}
+
+.learn-more-active {
+    background-color: hsl(240, 78%, 98%);
+    background-image: none;
+    color: hsl(237, 63%, 64%);
+
+    &:hover {
+        border: 1px solid hsl(240, 78%, 98%);
+        background-color:initial;
+        color: hsl(240, 78%, 98%);
+    }
+}
+
+.dollar-active {
+    color: hsl(240, 78%, 98%);
+}
+
+.plan-price-active {
+    color: hsl(240, 78%, 98%);
+}
+
+
+
+@media screen and (max-width:768px) {
+
+    html {
+        width: 100vw;
+        overflow-x: hidden;
+    }
+    
+    body {
+        width: 100%;
+        align-items: center;
+    }
+    
+    .design-stripe-bottom {
+        display: none;
+    }
+
+    .all-plan-details {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .active {
+        transform: scale(1);
+    }
+}
