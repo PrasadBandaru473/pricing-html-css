@@ -45,7 +45,7 @@ body {
 
 .select-plan-button {
     border: none;
-    background-image: linear-gradient(hsl(236, 72%, 79%),hsl(237, 63%, 64%));
+    background-image: linear-gradient(to right,hsl(236, 72%, 79%),hsl(237, 63%, 64%));
     border-radius: 20px;
     min-width: 3rem;
     padding: 0.2rem;
@@ -159,7 +159,7 @@ body {
 
 
 .learn-more {
-    background-image: linear-gradient(hsl(236, 72%, 79%),hsl(237, 63%, 64%));
+    background-image: linear-gradient(to right,hsl(236, 72%, 79%),hsl(237, 63%, 64%));
     padding: 0.6rem;
     color: hsl(240, 78%, 98%);
     font-weight: 700;
@@ -179,7 +179,7 @@ body {
 }
 
 .active {
-    background-image: linear-gradient(hsl(236, 72%, 79%),hsl(237, 63%, 64%));
+    background-image: linear-gradient(to right,hsl(236, 72%, 79%),hsl(237, 63%, 64%));
     color: hsl(240, 78%, 98%);
     transform: scale(1.07);
 }
