@@ -173,6 +173,7 @@ body {
         background-image: none;
         color: hsl(237, 63%, 64%);
         border: 1px solid hsl(233, 13%, 49%);
+        background-color: hsl(240, 78%, 98%);
         cursor: pointer;
     }
 }
