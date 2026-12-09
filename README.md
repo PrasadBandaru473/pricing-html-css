@@ -1,5 +1,7 @@
 # File Transfer pricing component
 
+**Live demo:** https://prasadbandaru473.github.io/pricing-html-css/
+
 ![Design preview for the File Transfer pricing component coding challenge](./design/desktop-preview.jpg)
 
 
